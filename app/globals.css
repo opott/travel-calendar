@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; }
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 44rem; margin: 0 auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+button { font: inherit; padding: 6px 14px; cursor: pointer; }
+details { padding: 8px 0; border-bottom: 1px solid #8884; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+footer { margin-top: 48px; font-size: 13px; opacity: 0.75; }
